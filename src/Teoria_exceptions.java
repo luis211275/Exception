@@ -1,13 +1,8 @@
-import java.io.FileNotFoundException;
-import java.io.IOException;
-import java.sql.SQLException;
 import java.util.ConcurrentModificationException;
 import java.util.InputMismatchException;
 import java.util.NoSuchElementException;
-import java.util.Stack;
-import java.util.concurrent.TimeoutException;
 
-public class Teoria {
+public class Teoria_exceptions {
     public static void main(String[] args) {
         try {
             int resultado = 10 / 0;
@@ -38,47 +33,17 @@ public class Teoria {
             //cuando el dato ingresado no es el mismo que el esperado
             System.out.println("Tipo de dato introducido incorrecto");
 
-        } catch (IOException e) {
-            //cuando ocurre un error en la entrada o salida de archivos
-            System.out.println("Error de entrada/salida");
-
-
-        } catch (FileNotFoundException e) {
-            //cuando no se encuentra el archivo especificado
-            System.out.println("Archivo no encontrado");
-
-
-        } catch (SQLException e) {
-            //cuando ocurre un error al trabajar con la base de datos
-            System.out.println("Error en la base de datos");
-
-
-        } catch (ConcurrentModificationException e) {
+        }  catch (ConcurrentModificationException e) {
             //cuando se modifica una coleccion mientras se esta intentando sobre ella
             System.out.println("Modificacion concurrente de una coleccion");
 
 
-        } catch (ClassNotFoundException e) {
-            //cuando no se encuentra una clase en la ejecucion
-            System.out.println("Clase no encontrada");
-
-
-        } catch (NoSuchElementException e) {
+        }  catch (NoSuchElementException e) {
             //cuando se intenta acceder a un elemento que no existe como scanners
             System.out.println("Elemento no encontrado");
 
 
-        } catch (TimeoutException e) {
-            //Cuando una operacion tarda mas del tiempo permitido
-            System.out.println("Tiempo de espera agotado");
-
-
-        } catch (InterruptedException e) {
-            //cuando la accion es interrumpida mientras se ejecuta
-            System.out.println("Error, se ha interrumpido");
-
-
-        } catch (StackOverflowError e) {
+        }  catch (StackOverflowError e) {
             //cuando ocurre una recursion infinita o desvordamiento de pila
             System.out.println("desvordamiento o recursion infinita");
 
