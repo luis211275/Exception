@@ -13,7 +13,6 @@ public class Teoria_collection {
 
 
 
-
         //Linked list--Lista con eliminaciones y modificaciones frecuentes, mas facil de modificar
         List<String> tareas = new LinkedList<String>();
         tareas.add("Hacer deberes");
@@ -21,6 +20,9 @@ public class Teoria_collection {
         tareas.add("Ir a academia de ingles");
         System.out.println(tareas.get(2));
         //Se puede usar para un historial de tareas que cambia constantemente
+
+
+
 
 
 
@@ -34,6 +36,7 @@ public class Teoria_collection {
         //emails unicos, sin poder ser duplicados.
 
 
+
         //TreeSet-->Elementos unicos que se van a ordenar automaticamente
         Set<Integer> numeros = new TreeSet<>();
         numeros.add(6);
@@ -44,13 +47,19 @@ public class Teoria_collection {
         //Lista de numeros que aunque no esten ordenados, se ordenan automaticamente
 
 
+
+
+
+
         //Queue-Estructura tipo cola (FIFO)
-        //LinkesList-->Procesa los elementos segun el orden de llegada
+        //LinkedList-->Procesa los elementos segun el orden de llegada
         Queue<String> cola = new LinkedList<>();
         cola.add("Cliente 1");
         cola.add("Cliente 2");
         System.out.println(cola.poll());//Cliente 1 por orden de llegada
         //Cola de clientes que al primero que añadas sera el primero en salir
+
+
 
         //PriorityQueue-Procesa primero el elemento con mayor prioridad, y no sigue orden de insercion
         Queue<Integer> prioridades = new PriorityQueue<>();
@@ -59,6 +68,9 @@ public class Teoria_collection {
         prioridades.add(2);
         System.out.println(prioridades.poll());//Saldra el 1 que es el de mayor prioridad
         //Listas de prioridades que la que tenga el numero menor será la mayor prioridad
+
+
+
 
 
 
